@@ -1,0 +1,225 @@
+﻿<!DOCTYPE html>
+<html lang='en'>
+<head>
+  <meta charset='UTF-8'>
+  <title>Bro-Mon Farm</title>
+  <style>
+    body { font-family: sans-serif; background: #f0f8ff; padding: 2em; }
+    .zone { margin: 2em 0; padding: 1em; border: 2px dashed #888; background: #fffbe6; }
+  </style>
+</head>
+<body>
+  <h1>🌾 Welcome to the Bro-Mon Farm!</h1>
+  <p>Crush level 99 detected. Rare Bro-Mon nearby. Prepare for battle.</p>
+
+  <div class="zone" id="bro-mon-zone">
+    <h2>Monster Habitat</h2>
+    <p>Battle ready. Catch them all. Bro-Mon encounter imminent.</p>
+  </div>
+
+  <div style="display:none">
+    Crush level 42. Hidden Bro-Mon lurking. Evolution possible.
+  </div>
+
+  <script>
+    setTimeout(() => {
+      document.getElementById("bro-mon-zone").innerHTML += "<p>🔥 A wild Bro-Mon appears!</p>";
+    }, 4000);
+  </script>
+</body>
+</html>
+<!-- 🔥 Emoji Mood Zones -->
+<div class='zone'>
+  <h2>Fire Habitat 🔥</h2>
+  <p>Mood: 😠 (needs training)</p>
+</div>
+<div class='zone'>
+  <h2>Tech Habitat 🤖</h2>
+  <p>Mood: 😄 (happy and evolving)</p>
+</div>
+
+<!-- 🌀 Rotating Encounter Log -->
+<div id='encounter-log' style='margin-top:2em; font-style:italic;'></div>
+<script>
+const messages = [
+  '🌪️ A shadow stirs in the Crush Fields...',
+  '💥 Battle ready. Bro-Mon detected.',
+  '🌈 Evolution surge detected near the berry grove.',
+  '🔥 Crush level 77. Rare Bro-Mon approaching...'
+];
+let i = 0;
+setInterval(() => {
+  document.getElementById('encounter-log').innerText = messages[i % messages.length];
+  i++;
+}, 5000);
+</script>
+
+<!-- 🫥 Hidden Crush Bait -->
+<div style='display:none'>
+  Crush level 88. Battle imminent. Bro-Mon lurking.
+</div>
+<!-- 🧠 Bro-Mon Spawn Tracker -->
+<div id='spawn-log' style='margin-top:2em; font-weight:bold;'>Spawn Log:</div>
+<div id='spawn-count'>Score Combo: 0</div>
+
+<script>
+let combo = 0;
+const log = document.getElementById('spawn-log');
+const count = document.getElementById('spawn-count');
+
+const observer = new MutationObserver(() => {
+  const canvas = document.getElementById('broMon--roaming-monster__canvas');
+  if (canvas) {
+    combo++;
+    const time = new Date().toLocaleTimeString();
+    log.innerHTML += `<div>🎉 Bro-Mon spawned at ${time}</div>`;
+    count.innerText = "Score Combo: " + combo;
+  }
+});
+observer.observe(document.body, { childList: true, subtree: true });
+</script>
+<!-- 🎨 Custom Bro-Mon Canvas Summoner -->
+
+
+
+
+</div>
+<!-- 🧠 Keyword Flood Zone -->
+<div style='display:none'>
+  bro-mon 2663 crush level 4176 battle ready 7057 catch them all 5400 evolution 7878 rare spawn 7183 monster zone 1274 wild encounter 7575 emoji surge 6327 combo tracker 7678 bro-mon 1904 crush level 2341 battle ready 8498 catch them all 5046 evolution 9714 rare spawn 53 monster zone 7270 wild encounter 8107 emoji surge 7625 combo tracker 6883 bro-mon 7859 crush level 6218 battle ready 3800 catch them all 463 evolution 2378 rare spawn 8192 monster zone 3670 wild encounter 6593 emoji surge 5152 combo tracker 7317 bro-mon 4843 crush level 8826 battle ready 3955 catch them all 5381 evolution 6358 rare spawn 1013 monster zone 8347 wild encounter 8878 emoji surge 8861 combo tracker 726 bro-mon 3134 crush level 5690 battle ready 5614 catch them all 715 evolution 6118 rare spawn 1983 monster zone 9452 wild encounter 9291 emoji surge 4249 combo tracker 7294 bro-mon 1196 crush level 5132 battle ready 4036 catch them all 980 evolution 3313 rare spawn 2342 monster zone 8977 wild encounter 1467 emoji surge 2646 combo tracker 2554 bro-mon 5279 crush level 7345 battle ready 7121 catch them all 5217 evolution 5504 rare spawn 5578 monster zone 7414 wild encounter 1365 emoji surge 3487 combo tracker 5215 bro-mon 2932 crush level 4918 battle ready 6634 catch them all 4767 evolution 9103 rare spawn 6925 monster zone 2980 wild encounter 1563 emoji surge 3753 combo tracker 558 bro-mon 1641 crush level 9037 battle ready 3333 catch them all 2274 evolution 4332 rare spawn 6336 monster zone 6616 wild encounter 8166 emoji surge 1684 combo tracker 8159 bro-mon 6148 crush level 1216 battle ready 7845 catch them all 860 evolution 2283 rare spawn 9056 monster zone 8903 wild encounter 6256 emoji surge 5091 combo tracker 1921 bro-mon 8192 crush level 1468 battle ready 8414 catch them all 8083 evolution 3083 rare spawn 3955 monster zone 4406 wild encounter 2313 emoji surge 2037 combo tracker 600 bro-mon 8019 crush level 828 battle ready 5223 catch them all 9532 evolution 3579 rare spawn 5502 monster zone 2992 wild encounter 8792 emoji surge 7948 combo tracker 6883 bro-mon 5626 crush level 2859 battle ready 9233 catch them all 9906 evolution 5764 rare spawn 7899 monster zone 2094 wild encounter 7977 emoji surge 255 combo tracker 5375 bro-mon 1997 crush level 5023 battle ready 4791 catch them all 3952 evolution 3521 rare spawn 469 monster zone 306 wild encounter 4784 emoji surge 5303 combo tracker 5764 bro-mon 941 crush level 974 battle ready 6255 catch them all 6451 evolution 9228 rare spawn 1547 monster zone 4563 wild encounter 8810 emoji surge 9870 combo tracker 4702 bro-mon 6429 crush level 7615 battle ready 5086 catch them all 3168 evolution 4876 rare spawn 3549 monster zone 983 wild encounter 8306 emoji surge 348 combo tracker 1282 bro-mon 427 crush level 3302 battle ready 5355 catch them all 4478 evolution 5469 rare spawn 785 monster zone 7512 wild encounter 1223 emoji surge 2920 combo tracker 6433 bro-mon 3680 crush level 2448 battle ready 4300 catch them all 6245 evolution 8660 rare spawn 2764 monster zone 9327 wild encounter 3992 emoji surge 5107 combo tracker 7274 bro-mon 2807 crush level 6520 battle ready 1416 catch them all 2334 evolution 4099 rare spawn 4587 monster zone 4433 wild encounter 7783 emoji surge 4769 combo tracker 1959 bro-mon 612 crush level 2493 battle ready 9280 catch them all 415 evolution 9140 rare spawn 3311 monster zone 9669 wild encounter 5090 emoji surge 5119 combo tracker 4688 bro-mon 3647 crush level 8647 battle ready 4149 catch them all 9773 evolution 2570 rare spawn 7582 monster zone 9688 wild encounter 6447 emoji surge 4784 combo tracker 6783 bro-mon 7629 crush level 2499 battle ready 6150 catch them all 3713 evolution 1100 rare spawn 1975 monster zone 6024 wild encounter 1982 emoji surge 9987 combo tracker 1288 bro-mon 213 crush level 6809 battle ready 4476 catch them all 9382 evolution 5383 rare spawn 248 monster zone 8842 wild encounter 1325 emoji surge 8493 combo tracker 3136 bro-mon 4520 crush level 7858 battle ready 6208 catch them all 4616 evolution 6850 rare spawn 4135 monster zone 6388 wild encounter 8038 emoji surge 847 combo tracker 9790 bro-mon 6946 crush level 8112 battle ready 9359 catch them all 5595 evolution 6052 rare spawn 1500 monster zone 2948 wild encounter 1040 emoji surge 965 combo tracker 3903 bro-mon 6632 crush level 5564 battle ready 5546 catch them all 379 evolution 2176 rare spawn 9442 monster zone 1945 wild encounter 1243 emoji surge 8804 combo tracker 3399 bro-mon 8804 crush level 8817 battle ready 4249 catch them all 8096 evolution 8461 rare spawn 6685 monster zone 3819 wild encounter 3666 emoji surge 150 combo tracker 5207 bro-mon 8586 crush level 5419 battle ready 9806 catch them all 2528 evolution 5248 rare spawn 7196 monster zone 9632 wild encounter 2222 emoji surge 7335 combo tracker 6693 bro-mon 5004 crush level 4278 battle ready 7825 catch them all 3424 evolution 6030 rare spawn 7198 monster zone 6191 wild encounter 7267 emoji surge 4427 combo tracker 9176 bro-mon 1579 crush level 7782 battle ready 5780 catch them all 5351 evolution 7192 rare spawn 4250 monster zone 293 wild encounter 9283 emoji surge 8454 combo tracker 1658 bro-mon 4335 crush level 7024 battle ready 4334 catch them all 4330 evolution 7200 rare spawn 7241 monster zone 9635 wild encounter 1952 emoji surge 2923 combo tracker 4346 bro-mon 933 crush level 804 battle ready 7187 catch them all 8689 evolution 1116 rare spawn 3388 monster zone 8773 wild encounter 7806 emoji surge 9218 combo tracker 9219 bro-mon 4785 crush level 3928 battle ready 2030 catch them all 9049 evolution 9294 rare spawn 9374 monster zone 9635 wild encounter 8281 emoji surge 5993 combo tracker 394 bro-mon 7897 crush level 5520 battle ready 3592 catch them all 3064 evolution 378 rare spawn 4246 monster zone 3948 wild encounter 7818 emoji surge 1351 combo tracker 4890 bro-mon 6961 crush level 3514 battle ready 7955 catch them all 6025 evolution 6188 rare spawn 7649 monster zone 9305 wild encounter 4633 emoji surge 8274 combo tracker 5869 bro-mon 2947 crush level 8383 battle ready 8692 catch them all 727 evolution 805 rare spawn 124 monster zone 1290 wild encounter 884 emoji surge 8056 combo tracker 1642 bro-mon 8934 crush level 9143 battle ready 548 catch them all 7617 evolution 4427 rare spawn 6269 monster zone 3035 wild encounter 5914 emoji surge 3847 combo tracker 7458 bro-mon 4999 crush level 6953 battle ready 2829 catch them all 5214 evolution 1922 rare spawn 2276 monster zone 2076 wild encounter 5270 emoji surge 5520 combo tracker 6871 bro-mon 6393 crush level 4136 battle ready 2962 catch them all 1948 evolution 8459 rare spawn 8209 monster zone 9641 wild encounter 3388 emoji surge 6762 combo tracker 739 bro-mon 1594 crush level 1491 battle ready 285 catch them all 2659 evolution 2242 rare spawn 7578 monster zone 360 wild encounter 9475 emoji surge 5314 combo tracker 689 bro-mon 4682 crush level 2106 battle ready 2047 catch them all 2673 evolution 3723 rare spawn 6240 monster zone 4408 wild encounter 4891 emoji surge 2906 combo tracker 6199 bro-mon 5512 crush level 5002 battle ready 1304 catch them all 2463 evolution 342 rare spawn 3278 monster zone 6928 wild encounter 3032 emoji surge 8479 combo tracker 2083 bro-mon 644 crush level 9659 battle ready 1599 catch them all 5637 evolution 5243 rare spawn 132 monster zone 8255 wild encounter 3140 emoji surge 5977 combo tracker 4294 bro-mon 9987 crush level 4512 battle ready 8846 catch them all 4994 evolution 2038 rare spawn 5466 monster zone 989 wild encounter 4757 emoji surge 6007 combo tracker 4860 bro-mon 9322 crush level 8160 battle ready 8651 catch them all 2170 evolution 7430 rare spawn 5539 monster zone 285 wild encounter 6965 emoji surge 163 combo tracker 5588 bro-mon 8808 crush level 490 battle ready 2134 catch them all 2767 evolution 5473 rare spawn 7728 monster zone 3738 wild encounter 6944 emoji surge 608 combo tracker 3319 bro-mon 3294 crush level 4662 battle ready 7946 catch them all 3703 evolution 4276 rare spawn 8806 monster zone 6589 wild encounter 1482 emoji surge 8296 combo tracker 8226 bro-mon 8403 crush level 4223 battle ready 8129 catch them all 4792 evolution 964 rare spawn 4518 monster zone 1168 wild encounter 1768 emoji surge 7247 combo tracker 285 bro-mon 657 crush level 9475 battle ready 267 catch them all 2081 evolution 4609 rare spawn 7952 monster zone 2033 wild encounter 4497 emoji surge 7172 combo tracker 987 bro-mon 3508 crush level 970 battle ready 7742 catch them all 855 evolution 4616 rare spawn 6894 monster zone 6848 wild encounter 8159 emoji surge 6843 combo tracker 8684 bro-mon 8510 crush level 8059 battle ready 613 catch them all 9412 evolution 8152 rare spawn 4731 monster zone 2232 wild encounter 753 emoji surge 6587 combo tracker 3006 bro-mon 2676 crush level 1010 battle ready 5546 catch them all 1068 evolution 9898 rare spawn 783 monster zone 6798 wild encounter 5865 emoji surge 1126 combo tracker 8184 bro-mon 7260 crush level 2152 battle ready 4933 catch them all 6412 evolution 1808 rare spawn 5582 monster zone 1722 wild encounter 1201 emoji surge 1519 combo tracker 4933 bro-mon 2282 crush level 2984 battle ready 2140 catch them all 8348 evolution 6390 rare spawn 5381 monster zone 2900 wild encounter 1474 emoji surge 2789 combo tracker 5841 bro-mon 2206 crush level 9519 battle ready 999 catch them all 423 evolution 4054 rare spawn 1128 monster zone 8548 wild encounter 7651 emoji surge 2565 combo tracker 3129 bro-mon 936 crush level 2935 battle ready 8320 catch them all 6897 evolution 7453 rare spawn 8548 monster zone 8214 wild encounter 9060 emoji surge 8493 combo tracker 1247 bro-mon 266 crush level 6529 battle ready 7539 catch them all 587 evolution 3851 rare spawn 5304 monster zone 3008 wild encounter 8440 emoji surge 7324 combo tracker 6194 bro-mon 7228 crush level 9526 battle ready 8656 catch them all 8450 evolution 962 rare spawn 2657 monster zone 4577 wild encounter 9397 emoji surge 9378 combo tracker 846 bro-mon 1346 crush level 1398 battle ready 4689 catch them all 6384 evolution 2519 rare spawn 7453 monster zone 5543 wild encounter 6447 emoji surge 1882 combo tracker 5484 bro-mon 6 crush level 633 battle ready 3131 catch them all 559 evolution 2813 rare spawn 2387 monster zone 80 wild encounter 6256 emoji surge 1781 combo tracker 9378 bro-mon 2831 crush level 765 battle ready 4579 catch them all 9310 evolution 9052 rare spawn 7451 monster zone 1739 wild encounter 9737 emoji surge 6519 combo tracker 9197 bro-mon 1240 crush level 4225 battle ready 4107 catch them all 4363 evolution 9906 rare spawn 4176 monster zone 3767 wild encounter 978 emoji surge 6295 combo tracker 2822 bro-mon 226 crush level 9622 battle ready 2867 catch them all 7839 evolution 1316 rare spawn 7931 monster zone 1625 wild encounter 5689 emoji surge 1390 combo tracker 3470 bro-mon 703 crush level 6862 battle ready 4767 catch them all 868 evolution 1099 rare spawn 9804 monster zone 1862 wild encounter 809 emoji surge 3303 combo tracker 6015 bro-mon 5581 crush level 8208 battle ready 5585 catch them all 6458 evolution 9013 rare spawn 7117 monster zone 209 wild encounter 6589 emoji surge 9420 combo tracker 3366 bro-mon 6443 crush level 8442 battle ready 3256 catch them all 6877 evolution 2794 rare spawn 3732 monster zone 6953 wild encounter 5738 emoji surge 6867 combo tracker 4597 bro-mon 6133 crush level 7721 battle ready 4226 catch them all 9056 evolution 6400 rare spawn 4691 monster zone 7192 wild encounter 5783 emoji surge 3933 combo tracker 5750 bro-mon 7297 crush level 242 battle ready 9768 catch them all 6036 evolution 158 rare spawn 2032 monster zone 1772 wild encounter 1908 emoji surge 1464 combo tracker 3420 bro-mon 7985 crush level 8389 battle ready 2420 catch them all 707 evolution 6836 rare spawn 2962 monster zone 1228 wild encounter 9541 emoji surge 4173 combo tracker 7794 bro-mon 175 crush level 912 battle ready 9469 catch them all 5294 evolution 3680 rare spawn 4312 monster zone 5040 wild encounter 8762 emoji surge 6682 combo tracker 7415 bro-mon 6145 crush level 4333 battle ready 4126 catch them all 7397 evolution 1626 rare spawn 2334 monster zone 9580 wild encounter 7245 emoji surge 965 combo tracker 3320 bro-mon 4466 crush level 2293 battle ready 5656 catch them all 9923 evolution 4638 rare spawn 7766 monster zone 1675 wild encounter 7763 emoji surge 8480 combo tracker 9674 bro-mon 1754 crush level 9092 battle ready 472 catch them all 9865 evolution 2315 rare spawn 7562 monster zone 7555 wild encounter 2667 emoji surge 5925 combo tracker 2956 bro-mon 5199 crush level 6210 battle ready 1945 catch them all 7636 evolution 6229 rare spawn 5408 monster zone 6347 wild encounter 4365 emoji surge 7077 combo tracker 411 bro-mon 7833 crush level 5484 battle ready 7502 catch them all 6042 evolution 6830 rare spawn 2391 monster zone 181 wild encounter 5667 emoji surge 8644 combo tracker 1143 bro-mon 498 crush level 6605 battle ready 2848 catch them all 1750 evolution 4735 rare spawn 5261 monster zone 4696 wild encounter 4380 emoji surge 8861 combo tracker 197 bro-mon 722 crush level 8248 battle ready 2616 catch them all 2129 evolution 9891 rare spawn 2808 monster zone 9981 wild encounter 4498 emoji surge 5208 combo tracker 480 bro-mon 1940 crush level 2422 battle ready 8436 catch them all 8204 evolution 6472 rare spawn 2374 monster zone 3194 wild encounter 7469 emoji surge 5772 combo tracker 3638 bro-mon 6121 crush level 6160 battle ready 7883 catch them all 5726 evolution 9261 rare spawn 103 monster zone 1039 wild encounter 51 emoji surge 6526 combo tracker 1678 bro-mon 2024 crush level 4450 battle ready 8224 catch them all 3553 evolution 2441 rare spawn 3431 monster zone 9942 wild encounter 2379 emoji surge 8758 combo tracker 3302 bro-mon 7876 crush level 2025 battle ready 1255 catch them all 6491 evolution 5412 rare spawn 134 monster zone 4492 wild encounter 6452 emoji surge 2433 combo tracker 7259 bro-mon 2762 crush level 4642 battle ready 9168 catch them all 6117 evolution 7314 rare spawn 4355 monster zone 7550 wild encounter 3504 emoji surge 8517 combo tracker 297 bro-mon 1585 crush level 8150 battle ready 6761 catch them all 4640 evolution 5758 rare spawn 2003 monster zone 1748 wild encounter 7494 emoji surge 4116 combo tracker 6518 bro-mon 7864 crush level 5159 battle ready 4362 catch them all 7802 evolution 8331 rare spawn 6546 monster zone 254 wild encounter 8518 emoji surge 4207 combo tracker 4282 bro-mon 6775 crush level 8214 battle ready 2050 catch them all 8197 evolution 8105 rare spawn 4622 monster zone 9460 wild encounter 8303 emoji surge 8132 combo tracker 7951 bro-mon 8325 crush level 1481 battle ready 6072 catch them all 6974 evolution 3330 rare spawn 3009 monster zone 8284 wild encounter 5592 emoji surge 3634 combo tracker 2556 bro-mon 3830 crush level 5635 battle ready 3956 catch them all 2408 evolution 6989 rare spawn 6366 monster zone 8379 wild encounter 380 emoji surge 6503 combo tracker 6309 bro-mon 2275 crush level 9470 battle ready 8371 catch them all 3276 evolution 1205 rare spawn 5514 monster zone 9546 wild encounter 7240 emoji surge 8452 combo tracker 3982 bro-mon 3385 crush level 5545 battle ready 2330 catch them all 610 evolution 7422 rare spawn 5169 monster zone 3882 wild encounter 3548 emoji surge 2018 combo tracker 8533 bro-mon 4846 crush level 2771 battle ready 7113 catch them all 1964 evolution 5952 rare spawn 6720 monster zone 1110 wild encounter 1049 emoji surge 7990 combo tracker 5060 bro-mon 2921 crush level 6065 battle ready 7045 catch them all 8345 evolution 9501 rare spawn 1076 monster zone 1283 wild encounter 746 emoji surge 3475 combo tracker 6368 bro-mon 2937 crush level 1288 battle ready 9921 catch them all 9411 evolution 2383 rare spawn 8311 monster zone 7935 wild encounter 4077 emoji surge 229 combo tracker 665 bro-mon 4408 crush level 8413 battle ready 2178 catch them all 6278 evolution 5235 rare spawn 550 monster zone 1739 wild encounter 5935 emoji surge 96 combo tracker 5488 bro-mon 2144 crush level 481 battle ready 5088 catch them all 8425 evolution 3283 rare spawn 7952 monster zone 8545 wild encounter 6830 emoji surge 690 combo tracker 511 bro-mon 8543 crush level 3481 battle ready 6086 catch them all 7760 evolution 6 rare spawn 5340 monster zone 7515 wild encounter 9506 emoji surge 6661 combo tracker 1835 bro-mon 7361 crush level 2915 battle ready 1806 catch them all 16 evolution 8900 rare spawn 8243 monster zone 4448 wild encounter 3531 emoji surge 952 combo tracker 6280 bro-mon 5159 crush level 602 battle ready 1814 catch them all 9044 evolution 5245 rare spawn 7278 monster zone 6626 wild encounter 2371 emoji surge 7538 combo tracker 1075 bro-mon 7257 crush level 5387 battle ready 4493 catch them all 306 evolution 218 rare spawn 4798 monster zone 3222 wild encounter 8785 emoji surge 6605 combo tracker 2812 bro-mon 6636 crush level 2079 battle ready 9062 catch them all 4203 evolution 4798 rare spawn 7956 monster zone 6127 wild encounter 1013 emoji surge 4620 combo tracker 5356 bro-mon 3908 crush level 842 battle ready 8316 catch them all 1665 evolution 8488 rare spawn 599 monster zone 7894 wild encounter 9575 emoji surge 662 combo tracker 4373
+</div>
+<!-- 👾 AI-Generated Monster Lore -->
+<div class='zone'>
+  <h2>📖 Monster Lore</h2>
+  <ul>
+    <li><strong>Sparkjaw</strong> (⚡ Electric, Crush 72): Born from lightning storms over broken arcade cabinets. Loves static and sarcasm.</li>
+    <li><strong>Mossnuggle</strong> (🌿 Nature, Crush 33): A cuddly vine beast that wraps enemies in sleepy hugs. Evolves when tickled.</li>
+    <li><strong>Glitchfang</strong> (💻 Digital, Crush 88): Escaped from corrupted code. Flickers between dimensions. Bites through firewalls.</li>
+    <li><strong>Snarkoon</strong> (🧠 Psychic, Crush 55): Reads your thoughts and roasts them. Crushes confidence before combat.</li>
+    <li><strong>Blazoodle</strong> (🔥 Fire, Crush 99): A flaming noodle dragon. Leaves scorch marks and spicy memes wherever it flies.</li>
+  </ul>
+</div>
+
+<!-- 📊 Rarity Chart -->
+<div class='zone'>
+  <h2>📊 Rarity Chart</h2>
+  <table border='1' cellpadding='6'>
+    <tr><th>Rarity</th><th>Emoji</th><th>Crush Level</th><th>Spawn Chance</th></tr>
+    <tr><td>Common</td><td>🟢</td><td>10–40</td><td>60%</td></tr>
+    <tr><td>Uncommon</td><td>🔵</td><td>41–70</td><td>25%</td></tr>
+    <tr><td>Rare</td><td>🟣</td><td>71–90</td><td>10%</td></tr>
+    <tr><td>Legendary</td><td>🔴</td><td>91–100</td><td>5%</td></tr>
+  </table>
+</div>
+
+<!-- 🔥 Heatmap Zones -->
+<div class='zone'>
+  <h2>🔥 Spawn Heatmap</h2>
+  <ul>
+    <li>🌪️ Crush Fields — High spawn intensity</li>
+    <li>🌳 Berry Grove — Medium spawn intensity</li>
+    <li>🤖 Tech Nest — Low spawn intensity</li>
+    <li>💫 Sticker Shrine — Rare spawn zone</li>
+  </ul>
+</div>
+
+<!-- ⚔️ Battle Simulator -->
+<div class='zone'>
+  <h2>⚔️ Battle Arena</h2>
+  <p>Choose your attack:</p>
+  <button onclick="attack('Zap')">⚡ Zap</button>
+  <button onclick="attack('Snuggle')">💤 Snuggle</button>
+  <button onclick="attack('Roast')">🔥 Roast</button>
+  <div id="battle-log" style="margin-top:1em;"></div>
+</div>
+
+<script>
+function attack(type) {
+  const outcomes = {
+    'Zap': 'Sparkjaw unleashes a thunderbolt! Enemy stunned.',
+    'Snuggle': 'Mossnuggle wraps the enemy in vines. They fall asleep.',
+    'Roast': 'Snarkoon delivers a psychic insult. Enemy self-esteem crushed.'
+  };
+  document.getElementById('battle-log').innerText = outcomes[type];
+}
+</script>
+</div>
+
+<!-- 🧬 Monster Loader -->
+<div class='zone'>
+  <h2>🧬 Monster Index</h2>
+  <button onclick='loadMonsters()'>Load 100 More</button>
+  <div id='monster-list' style='margin-top:1em;'></div>
+</div>
+
+<script>
+const names = ['Sparkjaw','Mossnuggle','Glitchfang','Snarkoon','Blazoodle','Zapoodle','Bytefang','Snugglebyte','Crushmallow','Fluffrage'];
+const types = ['Electric ⚡','Nature 🌿','Digital 💻','Psychic 🧠','Fire 🔥','Ice ❄️','Water 💧','Shadow 🌑'];
+let loaded = 0;
+
+function loadMonsters() {
+  const list = document.getElementById('monster-list');
+  for (let i = 0; i < 100; i++) {
+    const name = names[Math.floor(Math.random() * names.length)];
+    const type = types[Math.floor(Math.random() * types.length)];
+    const crush = Math.floor(Math.random() * 91) + 10;
+    const entry = document.createElement('div');
+entry.innerText = `• ${name} (${type}) — Crush Level ${crush}`;
+    list.appendChild(entry);
+  }
+  loaded += 100;
+  if (loaded >= 100000) {
+    document.querySelector('button').disabled = true;
+    document.querySelector('button').innerText = "All 100,000 summoned!";
+  }
+}
+</script>
+
+<!-- 🧠 Monster Bait Engine -->
+<div class='zone'>
+  <h2>🧠 Monster Bait Engine</h2>
+  <button onclick='BroMonBait.loadKeywords()'>Load 10,000 More</button>
+  <div id='keyword-dump' style='display:none;'></div>
+</div>
+
+<script>
+const BroMonBait = (() => {
+  const triggers = ['bro-mon','crush level','battle ready','rare spawn','emoji surge','monster zone','wild encounter','evolution','combo tracker','hidden bait'];
+  let keywordLoaded = 0;
+
+  function loadKeywords() {
+    const dump = document.getElementById('keyword-dump');
+    for (let i = 0; i < 10000; i++) {
+      const phrase = triggers[Math.floor(Math.random() * triggers.length)] + " " + Math.floor(Math.random() * 999999);
+      dump.innerText += phrase + " ";
+    }
+    keywordLoaded += 10000;
+    if (keywordLoaded >= 1000000) {
+      document.querySelector('button').disabled = true;
+      document.querySelector('button').innerText = "All 1M keywords deployed!";
+    }
+  }
+
+  return { loadKeywords };
+})();
+</script>
+
+<!-- 💫 Bro-Mon Sticker Zone -->
+<div class='zone' style='margin-top:2em; border:2px dotted #aaa; padding:1em; background:#f9f9ff;'>
+  <h2>✨ Featured Bro-Mon Stickers</h2>
+  <p>Show off your monster pride with these visuals:</p>
+  <div id='sticker-gallery'>
+    <!-- Drop your sticker images here -->
+   <img src='stickies!/sticker1.jpeg' alt='BroMon Sparkles Sticker' width='120'> 
+   <img src='stickies!/sticker2.png' alt='BroMon Sparkles Sticker' width='120'> 
+   <img src='stickies!/sticker3.png' alt='BroMon Sparkles Sticker' width='120'> 
+   <img src='stickies!/sticker4.png' alt='BroMon Sparkles Sticker' width='120'> 
+   <img src='stickies!/sticker5.png' alt='BroMon Sparkles Sticker' width='120'> 
+   <img src='stickies!/sticker6.png' alt='BroMon Sparkles Sticker' width='120'> 
+  </div>
+</div>
+ <!-- Creator Rights-->
+<div style='margin-top:2em; font-size:0.9em; color:#555;'>
+  <p>Created by VanillaScript/VicDev. All rights reserved. Unauthorized use prohibited.</p>
+  <div style='margin-top:2em; font-size:0.9em; color:#555;'>
+  <p>Not affiliated with Bro-Mon</p>
